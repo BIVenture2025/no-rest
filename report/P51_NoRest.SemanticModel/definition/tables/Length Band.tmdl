@@ -1,0 +1,45 @@
+/// How long an alert lasted.
+table 'Length Band'
+	lineageTag: d7da7fd3-b306-5a83-bdd4-703da8fd32c4
+
+	column Length
+		dataType: string
+		lineageTag: 0d415673-fdc5-5e01-9571-0be4cb73bb3c
+		summarizeBy: none
+		sourceColumn: Length
+		sortByColumn: 'From Minutes'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'From Minutes'
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e52855fc-18b7-5e12-85e7-250caafc45d9
+		summarizeBy: none
+		sourceColumn: From Minutes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'To Minutes'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: adc01bfc-d99a-5045-99a4-679c60b3fbe7
+		summarizeBy: none
+		sourceColumn: To Minutes
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Length Band' = m
+		mode: import
+		source =
+				let
+				    Rows = {{"Under 30 min",0,30},{"30 to 60 min",30,60},{"1 to 4 hours",60,240},{"Over 4 hours",240,1000000}},
+				    Result = #table(type table [Length = text, #"From Minutes" = Int64.Type, #"To Minutes" = Int64.Type], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

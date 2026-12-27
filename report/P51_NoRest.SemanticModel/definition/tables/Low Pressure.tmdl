@@ -1,0 +1,39 @@
+/// Each time the train's own low-pressure signal came on after at least 30 quiet minutes.
+table 'Low Pressure'
+	lineageTag: f5e58b5f-055c-54c2-bb65-2a9ddc2b39ac
+
+	column Started
+		isKey
+		dataType: dateTime
+		isHidden
+		formatString: d mmm yyyy hh:nn
+		lineageTag: 1ea2e475-fee5-5a5e-92e6-b00e55fbec4b
+		summarizeBy: none
+		sourceColumn: started
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'After Gap'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b86e415c-2c31-5a63-86c3-26706d8d173e
+		summarizeBy: none
+		sourceColumn: after_gap
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Low Pressure' = m
+		mode: import
+		source =
+				let
+				    Packed = Text.Combine({
+				        "H4sIAAAAAAAC/2WWXW4cMQyD33OKPcAuIMm/48sUAZr2tUhzf5TUTBJ6C+Tpi6GxSInevx+v7x9vP++vvz7e3n/8fv3zEhb2sHhYv9lYLVb43S9aHu43P4BWa3dTGrHKXD71bNw8ltXloWdB24q5Sn8621cZTxXqzfqKY7kpbTebrFDbTqOsYGml6KKu4qsOoWFZt62qvYXfLHABNKK0soKVZRud/Jq1VUJoMWpWyip63wLNUOFQHSr++LUCfcvX2UrV3RavcejZzgphq06hUB03q9CsSgUoSYqmm9KS+h7aRU19zzt0pZ00xqqH0pFKztVM6ZGaFar+fbPAHSC5reZyNgorYHZcKwTcxEGoM7TCYAWMz3YHUMwZZrJpb/ACZ3EN27523gzzMITCIfhWINB3x+1hzkmlb3OnuGx02KwUvR30wovSdvW2V0gl61QvQEeq3tUL0HlNn5lSdAFx2bRQN+qAuk0rnFvYMJNDaU11tt1MyrP+VKFfO1TrlxctnS9UvWrHoDjLYXWlk27C+VqVphf4hzetC9pwAd3Cxt08u3DtgrvZSLe6nCjjFm4OcaIwO1X3IinuW49dyehMAgqkqpfcrGKw+Yt2Os/sK0xEU4phaPirerbzbM09FppKZiNK582dblp9ooVKehcK589ZF3V67rxRHYud+plG29nPfTPtjc47byYe9/TYuUN73Ul12tg7ZqYak7bp1yKVRJaEdsF84Djp7PTPTB16h5FKNm6haDaoJDSDdeLxSM0ad1Ny56SDDmFjTWlGkebO4L5xqmFzSAXP1KiuXozMXz4AMElpXA79RzM97VBamOvIatfezlRGXEMzU8o0mjrrg26iN6aR69mc9XMehI50vtP5nVamkavqpDQNUSln48wS2ixnuW9ot+msj9wsCIYBfKaVU22+Uzo/dzcjt6V0nd+RU5L5UKfSzBIrmiXjSntMn6sX3G600HbVSZ206JSUM3eGvnoTjzrfANvmISnjcPLNso0Wvrz+VMHz7bai9Pxls+3FzDeg8reRJNfMX2LnpLp87UwC7Lzs5rx2PrZEnNc7jzcgmtJx6eAbPT6VnEK584xk3diZO1+ygn4NWY3HDV/beuM8GPWVXD/48rILhtfdX/4BjsGJaKQKAAA="}),
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"started", type datetime}, {"after_gap", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

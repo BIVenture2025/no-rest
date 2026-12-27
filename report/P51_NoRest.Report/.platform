@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "P51_NoRest"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a0b4398e-6162-523d-b310-59946a2fef5f"
+  }
+}

@@ -1,0 +1,25 @@
+/// The limits on the axis of the chart that compares them.
+table 'Limit Step'
+	lineageTag: fbb953c8-e648-5a26-8de9-185cdb3fbedc
+
+	column Minutes
+		isKey
+		dataType: int64
+		formatString: 0
+		lineageTag: f763d252-b958-507e-a6ad-ae6462480227
+		summarizeBy: none
+		sourceColumn: Minutes
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Limit Step' = m
+		mode: import
+		source =
+				let
+				    Rows = {{5},{10},{15},{20},{25},{30},{35},{40},{45},{50},{55},{60}},
+				    Result = #table(type table [Minutes = Int64.Type], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

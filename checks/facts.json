@@ -1,0 +1,6319 @@
+{
+ "facts": [
+  {
+   "id": "usual",
+   "dax": "[Usual Run]",
+   "value": 1.65,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "feb longest",
+   "dax": "[Longest Healthy Run]",
+   "value": 3.966667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "leak longest",
+   "dax": "[Longest Leak Run]",
+   "value": 30.113056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "readings",
+   "dax": "[Readings]",
+   "value": 1516948.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "signal",
+   "dax": "[Signal Times]",
+   "value": 123.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "signal gap",
+   "dax": "[Signal After Gap]",
+   "value": 103.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "long others",
+   "dax": "[Long Others]",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "runs",
+   "dax": "COUNTROWS ( Run )",
+   "value": 11149.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 5 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5 )",
+   "value": 157.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 5 )",
+   "value": 5.967313,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 5 )",
+   "value": 164.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 5 )",
+   "value": 62.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 5 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 5 )",
+   "value": 157.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5, 'Month'[Month Number] = 3 )",
+   "value": 52.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5, 'Month'[Month Number] = 4 )",
+   "value": 21.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5, 'Month'[Month Number] = 5 )",
+   "value": 31.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5, 'Month'[Month Number] = 6 )",
+   "value": 11.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5, 'Month'[Month Number] = 7 )",
+   "value": 32.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5, 'Month'[Month Number] = 8 )",
+   "value": 10.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 5, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 5, 'Length Band'[From Minutes] = 0 )",
+   "value": 139.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 5, 'Length Band'[From Minutes] = 30 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 5, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 5, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 5, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.020127,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "5 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 5, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "5 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 5, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 5, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.972176,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "5 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 5, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "5 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 5, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 5, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.412153,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "5 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 5, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "5 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 5, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 5, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.604433,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "5 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 5, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "5 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 5, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "5 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 5, Leak[Leak] = \"D\" )",
+   "value": 169.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "10 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 10 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10 )",
+   "value": 50.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 10 )",
+   "value": 1.900418,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 10 )",
+   "value": 57.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 10 )",
+   "value": 17.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 10 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 10 )",
+   "value": 50.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10, 'Month'[Month Number] = 3 )",
+   "value": 21.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10, 'Month'[Month Number] = 4 )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10, 'Month'[Month Number] = 5 )",
+   "value": 10.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10, 'Month'[Month Number] = 6 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10, 'Month'[Month Number] = 7 )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10, 'Month'[Month Number] = 8 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 10, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 10, 'Length Band'[From Minutes] = 0 )",
+   "value": 32.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 10, 'Length Band'[From Minutes] = 30 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 10, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 10, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 10, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.0236,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "10 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 10, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "10 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 10, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 10, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.975648,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "10 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 10, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "10 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 10, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 10, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.415625,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "10 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 10, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "10 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 10, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 10, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.607905,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "10 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 10, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "10 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 10, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "10 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 10, Leak[Leak] = \"D\" )",
+   "value": 164.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "15 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 15 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15 )",
+   "value": 26.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 15 )",
+   "value": 0.988217,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 15 )",
+   "value": 33.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 15 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 15 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 15 )",
+   "value": 26.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15, 'Month'[Month Number] = 3 )",
+   "value": 10.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15, 'Month'[Month Number] = 4 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15, 'Month'[Month Number] = 5 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15, 'Month'[Month Number] = 6 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15, 'Month'[Month Number] = 7 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 15, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 15, 'Length Band'[From Minutes] = 0 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 15, 'Length Band'[From Minutes] = 30 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 15, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 15, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 15, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.027072,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "15 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 15, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "15 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 15, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 15, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.97912,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "15 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 15, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "15 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 15, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 15, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.419097,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "15 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 15, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "15 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 15, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 15, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.611377,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "15 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 15, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "15 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 15, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "15 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 15, Leak[Leak] = \"D\" )",
+   "value": 159.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "20 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 20 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20 )",
+   "value": 22.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 20 )",
+   "value": 0.836184,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 20 )",
+   "value": 29.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 20 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 20 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 20 )",
+   "value": 22.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20, 'Month'[Month Number] = 3 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20, 'Month'[Month Number] = 4 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20, 'Month'[Month Number] = 5 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20, 'Month'[Month Number] = 6 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20, 'Month'[Month Number] = 7 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 20, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 20, 'Length Band'[From Minutes] = 0 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 20, 'Length Band'[From Minutes] = 30 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 20, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 20, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 20, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.030544,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "20 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 20, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "20 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 20, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 20, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.982593,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "20 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 20, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "20 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 20, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 20, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.422569,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "20 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 20, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "20 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 20, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 20, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.61485,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "20 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 20, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "20 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 20, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "20 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 20, Leak[Leak] = \"D\" )",
+   "value": 154.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "25 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 25 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25 )",
+   "value": 20.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 25 )",
+   "value": 0.760167,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 25 )",
+   "value": 27.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 25 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 25 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 25 )",
+   "value": 20.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25, 'Month'[Month Number] = 3 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25, 'Month'[Month Number] = 4 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25, 'Month'[Month Number] = 5 )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25, 'Month'[Month Number] = 6 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25, 'Month'[Month Number] = 7 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 25, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 25, 'Length Band'[From Minutes] = 0 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 25, 'Length Band'[From Minutes] = 30 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 25, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 25, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 25, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.034016,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "25 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 25, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "25 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 25, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 25, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.986065,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "25 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 25, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "25 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 25, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 25, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.426042,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "25 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 25, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "25 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 25, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 25, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.618322,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "25 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 25, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "25 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 25, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "25 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 25, Leak[Leak] = \"D\" )",
+   "value": 149.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "30 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 30 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30 )",
+   "value": 18.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 30 )",
+   "value": 0.684151,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 30 )",
+   "value": 25.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 30 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 30 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 30 )",
+   "value": 18.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30, 'Month'[Month Number] = 3 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30, 'Month'[Month Number] = 4 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30, 'Month'[Month Number] = 5 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30, 'Month'[Month Number] = 6 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30, 'Month'[Month Number] = 7 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 30, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 30, 'Length Band'[From Minutes] = 0 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 30, 'Length Band'[From Minutes] = 30 )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 30, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 30, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 30, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.037488,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "30 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 30, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "30 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 30, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 30, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.989537,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "30 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 30, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "30 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 30, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 30, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.429514,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "30 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 30, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "30 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 30, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 30, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.621794,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "30 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 30, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "30 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 30, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "30 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 30, Leak[Leak] = \"D\" )",
+   "value": 144.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "35 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 35 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35 )",
+   "value": 16.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 35 )",
+   "value": 0.608134,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 35 )",
+   "value": 23.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 35 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 35 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 35 )",
+   "value": 16.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35, 'Month'[Month Number] = 3 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35, 'Month'[Month Number] = 4 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35, 'Month'[Month Number] = 5 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35, 'Month'[Month Number] = 6 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35, 'Month'[Month Number] = 7 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 35, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 35, 'Length Band'[From Minutes] = 0 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 35, 'Length Band'[From Minutes] = 30 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 35, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 35, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 35, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.040961,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "35 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 35, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "35 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 35, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 35, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.993009,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "35 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 35, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "35 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 35, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 35, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.432986,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "35 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 35, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "35 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 35, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 35, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.625266,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "35 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 35, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "35 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 35, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "35 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 35, Leak[Leak] = \"D\" )",
+   "value": 139.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "40 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 40 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40 )",
+   "value": 15.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 40 )",
+   "value": 0.570125,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 40 )",
+   "value": 22.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 40 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 40 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 40 )",
+   "value": 15.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40, 'Month'[Month Number] = 3 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40, 'Month'[Month Number] = 4 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40, 'Month'[Month Number] = 5 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40, 'Month'[Month Number] = 6 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40, 'Month'[Month Number] = 7 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 40, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 40, 'Length Band'[From Minutes] = 0 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 40, 'Length Band'[From Minutes] = 30 )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 40, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 40, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 40, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.044433,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "40 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 40, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "40 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 40, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 40, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.996481,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "40 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 40, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "40 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 40, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 40, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.436458,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "40 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 40, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "40 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 40, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 40, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.628738,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "40 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 40, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "40 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 40, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "40 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 40, Leak[Leak] = \"D\" )",
+   "value": 134.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "45 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 45 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45 )",
+   "value": 15.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 45 )",
+   "value": 0.570125,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 45 )",
+   "value": 22.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 45 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 45 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 45 )",
+   "value": 15.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45, 'Month'[Month Number] = 3 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45, 'Month'[Month Number] = 4 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45, 'Month'[Month Number] = 5 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45, 'Month'[Month Number] = 6 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45, 'Month'[Month Number] = 7 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 45, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 45, 'Length Band'[From Minutes] = 0 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 45, 'Length Band'[From Minutes] = 30 )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 45, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 45, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 45, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.047905,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "45 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 45, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "45 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 45, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 45, Leak[Leak] = \"B\" ) * 1",
+   "value": 43980.999954,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "45 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 45, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "45 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 45, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 45, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.439931,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "45 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 45, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "45 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 45, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 45, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.632211,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "45 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 45, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "45 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 45, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "45 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 45, Leak[Leak] = \"D\" )",
+   "value": 129.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "50 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 50 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50 )",
+   "value": 13.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 50 )",
+   "value": 0.494109,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 50 )",
+   "value": 20.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 50 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 50 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 50 )",
+   "value": 13.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50, 'Month'[Month Number] = 3 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50, 'Month'[Month Number] = 4 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50, 'Month'[Month Number] = 5 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50, 'Month'[Month Number] = 6 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50, 'Month'[Month Number] = 7 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 50, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 50, 'Length Band'[From Minutes] = 0 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 50, 'Length Band'[From Minutes] = 30 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 50, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 50, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 50, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.051377,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "50 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 50, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "50 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 50, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 50, Leak[Leak] = \"B\" ) * 1",
+   "value": 43981.003426,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "50 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 50, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "50 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 50, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 50, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.443403,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "50 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 50, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "50 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 50, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 50, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.635683,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "50 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 50, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "50 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 50, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "50 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 50, Leak[Leak] = \"D\" )",
+   "value": 124.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "55 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 55 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55 )",
+   "value": 11.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 55 )",
+   "value": 0.418092,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 55 )",
+   "value": 18.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 55 )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 55 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 55 )",
+   "value": 11.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55, 'Month'[Month Number] = 3 )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55, 'Month'[Month Number] = 4 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55, 'Month'[Month Number] = 5 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55, 'Month'[Month Number] = 6 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55, 'Month'[Month Number] = 7 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 55, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 55, 'Length Band'[From Minutes] = 0 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 55, 'Length Band'[From Minutes] = 30 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 55, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 55, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 55, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.05485,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "55 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 55, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "55 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 55, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 55, Leak[Leak] = \"B\" ) * 1",
+   "value": 43981.006898,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "55 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 55, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "55 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 55, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 55, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.446875,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "55 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 55, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "55 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 55, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 55, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.639155,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "55 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 55, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "55 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 55, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "55 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 55, Leak[Leak] = \"D\" )",
+   "value": 119.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "60 caught",
+   "dax": "CALCULATE ( [Leaks Caught], 'Alert After'[Alert After] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 others",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60 )",
+   "value": 10.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 week",
+   "dax": "CALCULATE ( [Others a Week], 'Alert After'[Alert After] = 60 )",
+   "value": 0.380084,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 all",
+   "dax": "CALCULATE ( [Alerts], 'Alert After'[Alert After] = 60 )",
+   "value": 17.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 refills",
+   "dax": "CALCULATE ( [Refill Alerts], 'Alert After'[Alert After] = 60 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 axis in",
+   "dax": "CALCULATE ( [In Reports At Limit], 'Limit Step'[Minutes] = 60 )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 axis others",
+   "dax": "CALCULATE ( [Others At Limit], 'Limit Step'[Minutes] = 60 )",
+   "value": 10.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 month 2",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60, 'Month'[Month Number] = 2 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 month 3",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60, 'Month'[Month Number] = 3 )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 month 4",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60, 'Month'[Month Number] = 4 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 month 5",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60, 'Month'[Month Number] = 5 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 month 6",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60, 'Month'[Month Number] = 6 )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 month 7",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60, 'Month'[Month Number] = 7 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 month 8",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60, 'Month'[Month Number] = 8 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 month 9",
+   "dax": "CALCULATE ( [Other Alerts], 'Alert After'[Alert After] = 60, 'Month'[Month Number] = 9 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 band 0",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 60, 'Length Band'[From Minutes] = 0 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 band 30",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 60, 'Length Band'[From Minutes] = 30 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 band 60",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 60, 'Length Band'[From Minutes] = 60 )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 band 240",
+   "dax": "CALCULATE ( [Band Alerts], 'Alert After'[Alert After] = 60, 'Length Band'[From Minutes] = 240 )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 A alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 60, Leak[Leak] = \"A\" ) * 1",
+   "value": 43939.058322,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "60 A run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 60, Leak[Leak] = \"A\" )",
+   "value": 1531.616667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "60 A signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 60, Leak[Leak] = \"A\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 B alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 60, Leak[Leak] = \"B\" ) * 1",
+   "value": 43981.01037,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "60 B run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 60, Leak[Leak] = \"B\" )",
+   "value": 401.833333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "60 B signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 60, Leak[Leak] = \"B\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 C alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 60, Leak[Leak] = \"C\" ) * 1",
+   "value": 43987.450347,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "60 C run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 60, Leak[Leak] = \"C\" )",
+   "value": 1806.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "60 C signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 60, Leak[Leak] = \"C\" ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 D alert",
+   "dax": "CALCULATE ( [Alert Time], 'Alert After'[Alert After] = 60, Leak[Leak] = \"D\" ) * 1",
+   "value": 44027.642627,
+   "tol": 1e-05,
+   "source": "count.py"
+  },
+  {
+   "id": "60 D run",
+   "dax": "CALCULATE ( [Leak Run Minutes], 'Alert After'[Alert After] = 60, Leak[Leak] = \"D\" )",
+   "value": 176.783333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "60 D signal",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Low Time], 'Alert After'[Alert After] = 60, Leak[Leak] = \"D\" ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "60 D warning",
+   "dax": "CALCULATE ( [Warning], 'Alert After'[Alert After] = 60, Leak[Leak] = \"D\" )",
+   "value": 114.8,
+   "tol": 0.01,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-01",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 1 ) )",
+   "value": 0.033056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-01 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 1 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-02",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 2 ) )",
+   "value": 0.038611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-02 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 2 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-03",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 3 ) )",
+   "value": 0.027778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-03 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 3 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-04",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 4 ) )",
+   "value": 0.043889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-04 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 4 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-05",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 5 ) )",
+   "value": 0.035833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-05 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 5 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-06",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 6 ) )",
+   "value": 0.052222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-06 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 6 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-07",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 7 ) )",
+   "value": 0.066111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-07 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 7 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-08",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 8 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-08 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 8 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-09",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 9 ) )",
+   "value": 0.038611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-09 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 9 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-10",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 10 ) )",
+   "value": 0.038333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-10 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 10 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-11",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 11 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-11 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 11 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-12",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 12 ) )",
+   "value": 0.035833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-12 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 12 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-13",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 13 ) )",
+   "value": 0.035833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-13 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 13 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-14",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 14 ) )",
+   "value": 0.044167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-14 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 14 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-15",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 15 ) )",
+   "value": 0.041111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-15 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 15 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-16",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 16 ) )",
+   "value": 0.030278,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-16 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 16 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-17",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 17 ) )",
+   "value": 0.033056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-17 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 17 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-18",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 18 ) )",
+   "value": 0.035556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-18 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 18 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-19",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 19 ) )",
+   "value": 0.035833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-19 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 19 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-20",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 20 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-20 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 20 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-21",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 21 ) )",
+   "value": 0.038611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-21 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 21 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-22",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 22 ) )",
+   "value": 0.038611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-22 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 22 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-23",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 23 ) )",
+   "value": 0.049444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-23 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 23 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-24",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 24 ) )",
+   "value": 0.035833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-24 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 24 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-25",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 25 ) )",
+   "value": 0.035833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-25 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 25 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-26",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 26 ) )",
+   "value": 0.030556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-26 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 26 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-27",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 27 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-27 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 27 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-28",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 2, 28 ) )",
+   "value": 0.038611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-02-28 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 2, 28 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-01",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 1 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-01 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 1 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-02",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 2 ) )",
+   "value": 0.077222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-02 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 2 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-03",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 3 ) )",
+   "value": 0.113056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-03 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 3 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-04",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 4 ) )",
+   "value": 0.066111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-04 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 4 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-05",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 5 ) )",
+   "value": 0.291944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-05 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 5 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-06",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 6 ) )",
+   "value": 1.291111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-06 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 6 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-07",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 7 ) )",
+   "value": 0.19,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-07 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 7 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-08",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 8 ) )",
+   "value": 0.044167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-08 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 8 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-09",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 9 ) )",
+   "value": 0.468056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-09 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 9 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-10",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 10 ) )",
+   "value": 0.283889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-10 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 10 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-11",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 11 ) )",
+   "value": 0.914167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-11 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 11 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-12",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 12 ) )",
+   "value": 11.562222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-12 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 12 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-13",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 13 ) )",
+   "value": 0.049444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-13 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 13 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-14",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 14 ) )",
+   "value": 0.118333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-14 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 14 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-15",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 15 ) )",
+   "value": 0.162778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-15 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 15 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-16",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 16 ) )",
+   "value": 0.101944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-16 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 16 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-17",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 17 ) )",
+   "value": 0.066111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-17 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 17 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-18",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 18 ) )",
+   "value": 0.052222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-18 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 18 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-19",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 19 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-19 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 19 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-20",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 20 ) )",
+   "value": 0.074167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-20 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 20 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-21",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 21 ) )",
+   "value": 0.063333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-21 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 21 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-22",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 22 ) )",
+   "value": 0.123889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-22 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 22 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-23",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 23 ) )",
+   "value": 0.096389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-23 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 23 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-24",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 24 ) )",
+   "value": 0.08,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-24 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 24 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-25",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 25 ) )",
+   "value": 0.154167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-25 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 25 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-26",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 26 ) )",
+   "value": 0.872778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-26 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 26 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-27",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 27 ) )",
+   "value": 4.433611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-27 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 27 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-28",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 28 ) )",
+   "value": 20.728333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-28 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 28 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-30",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 30 ) )",
+   "value": 0.126667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-30 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 30 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-31",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 3, 31 ) )",
+   "value": 0.178889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-03-31 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 3, 31 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-01",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 1 ) )",
+   "value": 0.08,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-01 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 1 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-02",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 2 ) )",
+   "value": 0.066111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-02 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 2 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-03",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 3 ) )",
+   "value": 0.063333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-03 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 3 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-04",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 4 ) )",
+   "value": 0.057778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-04 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 4 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-05",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 5 ) )",
+   "value": 0.063056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-05 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 5 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-06",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 6 ) )",
+   "value": 0.165278,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-06 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 6 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-07",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 7 ) )",
+   "value": 0.082778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-07 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 7 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-08",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 8 ) )",
+   "value": 0.113056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-08 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 8 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-09",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 9 ) )",
+   "value": 0.063333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-09 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 9 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-10",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 10 ) )",
+   "value": 0.11,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-10 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 10 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-11",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 11 ) )",
+   "value": 0.110278,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-11 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 11 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-12",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 12 ) )",
+   "value": 11.758056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-12 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 12 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-13",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 13 ) )",
+   "value": 0.101667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-13 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 13 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-14",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 14 ) )",
+   "value": 0.0525,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-14 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 14 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-15",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 15 ) )",
+   "value": 0.082778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-15 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 15 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-16",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 16 ) )",
+   "value": 0.148889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-16 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 16 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-17",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 17 ) )",
+   "value": 0.079722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-17 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 17 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-18",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 18 ) )",
+   "value": 25.526944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-18 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 18 ) ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-19",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 19 ) )",
+   "value": 0.223056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-19 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 19 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-20",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 20 ) )",
+   "value": 0.085556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-20 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 20 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-21",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 21 ) )",
+   "value": 0.038611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-21 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 21 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-22",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 22 ) )",
+   "value": 0.046667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-22 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 22 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-23",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 23 ) )",
+   "value": 0.11,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-23 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 23 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-24",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 24 ) )",
+   "value": 0.090833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-24 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 24 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-25",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 25 ) )",
+   "value": 0.035833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-25 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 25 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-27",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 27 ) )",
+   "value": 0.233889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-27 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 27 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-28",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 28 ) )",
+   "value": 0.057778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-28 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 28 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-29",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 29 ) )",
+   "value": 0.611111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-29 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 29 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-30",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 4, 30 ) )",
+   "value": 0.060556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-04-30 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 4, 30 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-01",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 1 ) )",
+   "value": 0.192778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-01 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 1 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-02",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 2 ) )",
+   "value": 0.077222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-02 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 2 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-03",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 3 ) )",
+   "value": 0.0525,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-03 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 3 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-04",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 4 ) )",
+   "value": 0.104722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-04 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 4 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-05",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 5 ) )",
+   "value": 0.066111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-05 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 5 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-06",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 6 ) )",
+   "value": 0.079722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-06 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 6 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-07",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 7 ) )",
+   "value": 0.096389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-07 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 7 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-08",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 8 ) )",
+   "value": 0.154167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-08 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 8 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-09",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 9 ) )",
+   "value": 0.08,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-09 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 9 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-10",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 10 ) )",
+   "value": 0.4075,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-10 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 10 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-11",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 11 ) )",
+   "value": 0.074444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-11 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 11 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-12",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 12 ) )",
+   "value": 0.096389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-12 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 12 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-13",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 13 ) )",
+   "value": 11.212222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-13 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 13 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-14",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 14 ) )",
+   "value": 0.159722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-14 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 14 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-15",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 15 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-15 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 15 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-16",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 16 ) )",
+   "value": 0.099167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-16 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 16 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-17",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 17 ) )",
+   "value": 0.215,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-17 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 17 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-18",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 18 ) )",
+   "value": 0.492778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-18 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 18 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-19",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 19 ) )",
+   "value": 21.434167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-19 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 19 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-20",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 20 ) )",
+   "value": 0.121111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-20 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 20 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-21",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 21 ) )",
+   "value": 0.258889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-21 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 21 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-22",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 22 ) )",
+   "value": 0.057778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-22 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 22 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-23",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 23 ) )",
+   "value": 0.518056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-23 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 23 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-24",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 24 ) )",
+   "value": 0.038333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-24 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 24 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-25",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 25 ) )",
+   "value": 0.187222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-25 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 25 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-26",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 26 ) )",
+   "value": 0.145833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-26 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 26 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-28",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 28 ) )",
+   "value": 0.068611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-28 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 28 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-29",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 29 ) )",
+   "value": 6.697222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-29 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 29 ) ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-30",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 30 ) )",
+   "value": 0.066111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-30 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 30 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-31",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 5, 31 ) )",
+   "value": 0.104444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-05-31 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 5, 31 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-01",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 1 ) )",
+   "value": 0.820556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-01 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 1 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-02",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 2 ) )",
+   "value": 0.076944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-02 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 2 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-03",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 3 ) )",
+   "value": 1.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-03 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 3 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-04",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 4 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-04 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 4 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-05",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 5 ) )",
+   "value": 30.113056,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-05 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 5 ) ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-06",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 6 ) )",
+   "value": 6.520833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-06 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 6 ) ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-07",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 7 ) )",
+   "value": 11.228889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-07 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 7 ) ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-08",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 8 ) )",
+   "value": 1.318889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-08 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 8 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-09",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 9 ) )",
+   "value": 0.043889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-09 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 9 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-10",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 10 ) )",
+   "value": 0.101944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-10 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 10 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-11",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 11 ) )",
+   "value": 0.044167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-11 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 11 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-12",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 12 ) )",
+   "value": 0.055,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-12 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 12 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-13",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 13 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-13 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 13 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-14",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 14 ) )",
+   "value": 0.049444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-14 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 14 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-15",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 15 ) )",
+   "value": 0.049722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-15 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 15 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-16",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 16 ) )",
+   "value": 0.063333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-16 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 16 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-17",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 17 ) )",
+   "value": 0.154167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-17 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 17 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-18",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 18 ) )",
+   "value": 0.173333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-18 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 18 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-19",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 19 ) )",
+   "value": 0.055278,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-19 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 19 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-20",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 20 ) )",
+   "value": 0.055,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-20 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 20 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-21",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 21 ) )",
+   "value": 0.1075,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-21 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 21 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-22",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 22 ) )",
+   "value": 0.092222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-22 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 22 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-25",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 25 ) )",
+   "value": 0.049722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-25 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 25 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-26",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 26 ) )",
+   "value": 0.049722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-26 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 26 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-27",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 27 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-27 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 27 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-28",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 28 ) )",
+   "value": 0.170556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-28 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 28 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-29",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 29 ) )",
+   "value": 0.049722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-29 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 29 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-30",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 6, 30 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-06-30 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 6, 30 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-01",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 1 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-01 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 1 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-02",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 2 ) )",
+   "value": 0.057778,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-02 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 2 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-03",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 3 ) )",
+   "value": 0.055,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-03 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 3 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-04",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 4 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-04 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 4 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-05",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 5 ) )",
+   "value": 0.043889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-05 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 5 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-06",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 6 ) )",
+   "value": 0.156944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-06 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 6 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-07",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 7 ) )",
+   "value": 0.132222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-07 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 7 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-08",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 8 ) )",
+   "value": 0.578333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-08 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 8 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-09",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 9 ) )",
+   "value": 0.115556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-09 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 9 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-10",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 10 ) )",
+   "value": 0.126389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-10 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 10 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-11",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 11 ) )",
+   "value": 0.176389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-11 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 11 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-12",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 12 ) )",
+   "value": 0.129444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-12 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 12 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-13",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 13 ) )",
+   "value": 0.099167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-13 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 13 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-14",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 14 ) )",
+   "value": 0.071667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-14 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 14 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-15",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 15 ) )",
+   "value": 2.946389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-15 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 15 ) ) ), 0, 1 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-16",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 16 ) )",
+   "value": 0.055278,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-16 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 16 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-17",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 17 ) )",
+   "value": 0.974722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-17 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 17 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-18",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 18 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-18 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 18 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-19",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 19 ) )",
+   "value": 0.049722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-19 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 19 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-20",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 20 ) )",
+   "value": 0.041389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-20 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 20 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-21",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 21 ) )",
+   "value": 0.043889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-21 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 21 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-22",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 22 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-22 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 22 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-23",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 23 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-23 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 23 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-24",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 24 ) )",
+   "value": 0.129444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-24 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 24 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-25",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 25 ) )",
+   "value": 0.088333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-25 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 25 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-26",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 26 ) )",
+   "value": 0.096389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-26 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 26 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-27",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 27 ) )",
+   "value": 0.148611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-27 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 27 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-28",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 28 ) )",
+   "value": 0.121111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-28 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 28 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-29",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 29 ) )",
+   "value": 0.1075,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-29 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 29 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-30",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 30 ) )",
+   "value": 0.123889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-30 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 30 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-31",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 7, 31 ) )",
+   "value": 0.151389,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-07-31 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 7, 31 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-01",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 1 ) )",
+   "value": 0.1375,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-01 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 1 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-02",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 2 ) )",
+   "value": 0.055278,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-02 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 2 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-03",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 3 ) )",
+   "value": 0.200833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-03 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 3 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-04",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 4 ) )",
+   "value": 0.038611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-04 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 4 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-05",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 5 ) )",
+   "value": 0.209444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-05 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 5 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-06",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 6 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-06 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 6 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-07",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 7 ) )",
+   "value": 0.038611,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-07 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 7 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-08",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 8 ) )",
+   "value": 0.043889,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-08 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 8 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-09",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 9 ) )",
+   "value": 0.060556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-09 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 9 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-10",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 10 ) )",
+   "value": 0.060556,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-10 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 10 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-11",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 11 ) )",
+   "value": 0.046667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-11 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 11 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-12",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 12 ) )",
+   "value": 0.126667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-12 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 12 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-13",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 13 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-13 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 13 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-14",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 14 ) )",
+   "value": 0.052222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-14 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 14 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-15",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 15 ) )",
+   "value": 0.154167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-15 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 15 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-16",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 16 ) )",
+   "value": 0.1375,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-16 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 16 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-17",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 17 ) )",
+   "value": 0.170833,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-17 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 17 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-18",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 18 ) )",
+   "value": 0.038333,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-18 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 18 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-19",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 19 ) )",
+   "value": 0.154167,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-19 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 19 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-20",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 20 ) )",
+   "value": 0.0825,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-20 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 20 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-21",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 21 ) )",
+   "value": 0.076944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-21 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 21 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-22",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 22 ) )",
+   "value": 0.0525,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-22 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 22 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-23",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 23 ) )",
+   "value": 0.132222,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-23 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 23 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-24",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 24 ) )",
+   "value": 0.049722,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-24 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 24 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-25",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 25 ) )",
+   "value": 0.046944,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-25 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 25 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-26",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 26 ) )",
+   "value": 0.0525,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-26 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 26 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-27",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 27 ) )",
+   "value": 0.066111,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-27 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 27 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-28",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 28 ) )",
+   "value": 0.055,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-28 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 28 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-29",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 29 ) )",
+   "value": 0.049444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-29 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 29 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-30",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 30 ) )",
+   "value": 0.046667,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-30 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 30 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-31",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 8, 31 ) )",
+   "value": 0.049444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-08-31 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 8, 31 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-09-01",
+   "dax": "CALCULATE ( [Day In Report] + [Day Not In Report], 'Day'[Day] = DATE ( 2020, 9, 1 ) )",
+   "value": 0.049444,
+   "tol": 0.001,
+   "source": "count.py"
+  },
+  {
+   "id": "day 2020-09-01 in",
+   "dax": "IF ( ISBLANK ( CALCULATE ( [Day In Report], 'Day'[Day] = DATE ( 2020, 9, 1 ) ) ), 0, 1 )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H -90",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = -90 )",
+   "value": 9.094667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H -30",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = -30 )",
+   "value": 9.307333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H 30",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = 30 )",
+   "value": 9.6,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H 90",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = 90 )",
+   "value": 8.565,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H 150",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = 150 )",
+   "value": 8.326667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H 210",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = 210 )",
+   "value": 9.18,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H 270",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = 270 )",
+   "value": 9.855667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H 330",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = 330 )",
+   "value": 9.338333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H 390",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = 390 )",
+   "value": 9.448333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace H 450",
+   "dax": "CALCULATE ( [Healthy Pressure], Trace[Minute Number] = 450 )",
+   "value": 9.787667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace A 30",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 30, Leak[Leak] = \"A\" )",
+   "value": 8.743,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace A 90",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 90, Leak[Leak] = \"A\" )",
+   "value": 8.748333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace A 150",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 150, Leak[Leak] = \"A\" )",
+   "value": 8.742667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace A 210",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 210, Leak[Leak] = \"A\" )",
+   "value": 8.763714,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace A 270",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 270, Leak[Leak] = \"A\" )",
+   "value": 8.918667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace A 330",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 330, Leak[Leak] = \"A\" )",
+   "value": 8.667667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace A 390",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 390, Leak[Leak] = \"A\" )",
+   "value": 8.874333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace A 450",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 450, Leak[Leak] = \"A\" )",
+   "value": 8.849,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B -90",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = -90, Leak[Leak] = \"B\" )",
+   "value": 9.239333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B -30",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = -30, Leak[Leak] = \"B\" )",
+   "value": 8.277333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B 30",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 30, Leak[Leak] = \"B\" )",
+   "value": 8.526667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B 90",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 90, Leak[Leak] = \"B\" )",
+   "value": 8.410333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B 150",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 150, Leak[Leak] = \"B\" )",
+   "value": 8.344667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B 210",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 210, Leak[Leak] = \"B\" )",
+   "value": 8.382333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B 270",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 270, Leak[Leak] = \"B\" )",
+   "value": 8.376667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B 330",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 330, Leak[Leak] = \"B\" )",
+   "value": 8.36,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B 390",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 390, Leak[Leak] = \"B\" )",
+   "value": 8.37,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace B 450",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 450, Leak[Leak] = \"B\" )",
+   "value": 9.312667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C -90",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = -90, Leak[Leak] = \"C\" )",
+   "value": 8.505333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C -30",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = -30, Leak[Leak] = \"C\" )",
+   "value": 9.238,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C 30",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 30, Leak[Leak] = \"C\" )",
+   "value": 8.200667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C 90",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 90, Leak[Leak] = \"C\" )",
+   "value": 8.104,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C 150",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 150, Leak[Leak] = \"C\" )",
+   "value": 7.913333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C 210",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 210, Leak[Leak] = \"C\" )",
+   "value": 7.909667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C 270",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 270, Leak[Leak] = \"C\" )",
+   "value": 7.619333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C 330",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 330, Leak[Leak] = \"C\" )",
+   "value": 8.119,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C 390",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 390, Leak[Leak] = \"C\" )",
+   "value": 8.091667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace C 450",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 450, Leak[Leak] = \"C\" )",
+   "value": 8.068333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D -90",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = -90, Leak[Leak] = \"D\" )",
+   "value": 9.426,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D -30",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = -30, Leak[Leak] = \"D\" )",
+   "value": 9.052,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D 30",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 30, Leak[Leak] = \"D\" )",
+   "value": 9.879,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D 90",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 90, Leak[Leak] = \"D\" )",
+   "value": 8.839667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D 150",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 150, Leak[Leak] = \"D\" )",
+   "value": 7.715333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D 210",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 210, Leak[Leak] = \"D\" )",
+   "value": 7.256571,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D 270",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 270, Leak[Leak] = \"D\" )",
+   "value": 9.512857,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D 330",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 330, Leak[Leak] = \"D\" )",
+   "value": 8.337333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D 390",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 390, Leak[Leak] = \"D\" )",
+   "value": 9.148333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "trace D 450",
+   "dax": "CALCULATE ( [Leak Pressure], Trace[Minute Number] = 450, Leak[Leak] = \"D\" )",
+   "value": 8.589667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July -60 15",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = -60, 'Alert After'[Alert After] = 15 )",
+   "value": 8.552333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July -60 40",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = -60, 'Alert After'[Alert After] = 40 )",
+   "value": 8.552333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July -45 15",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = -45, 'Alert After'[Alert After] = 15 )",
+   "value": 10.137333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July -45 40",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = -45, 'Alert After'[Alert After] = 40 )",
+   "value": 10.137333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July -30 15",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = -30, 'Alert After'[Alert After] = 15 )",
+   "value": 9.052,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July -30 40",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = -30, 'Alert After'[Alert After] = 40 )",
+   "value": 9.052,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July -15 15",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = -15, 'Alert After'[Alert After] = 15 )",
+   "value": 9.890333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July -15 40",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = -15, 'Alert After'[Alert After] = 40 )",
+   "value": 9.890333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 0 15",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = 0, 'Alert After'[Alert After] = 15 )",
+   "value": 8.344571,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 0 40",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = 0, 'Alert After'[Alert After] = 40 )",
+   "value": 8.344571,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 15 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 15, 'Alert After'[Alert After] = 15 )",
+   "value": 10.042667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 15 40",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = 15, 'Alert After'[Alert After] = 40 )",
+   "value": 10.042667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 30 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 30, 'Alert After'[Alert After] = 15 )",
+   "value": 9.879,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 30 40",
+   "dax": "CALCULATE ( [Pressure Before], Trace[Minute Number] = 30, 'Alert After'[Alert After] = 40 )",
+   "value": 9.879,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 45 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 45, 'Alert After'[Alert After] = 15 )",
+   "value": 9.380667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 45 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 45, 'Alert After'[Alert After] = 40 )",
+   "value": 9.380667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 60 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 60, 'Alert After'[Alert After] = 15 )",
+   "value": 9.620333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 60 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 60, 'Alert After'[Alert After] = 40 )",
+   "value": 9.620333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 75 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 75, 'Alert After'[Alert After] = 15 )",
+   "value": 9.014333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 75 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 75, 'Alert After'[Alert After] = 40 )",
+   "value": 9.014333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 90 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 90, 'Alert After'[Alert After] = 15 )",
+   "value": 8.839667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 90 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 90, 'Alert After'[Alert After] = 40 )",
+   "value": 8.839667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 105 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 105, 'Alert After'[Alert After] = 15 )",
+   "value": 8.202,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 105 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 105, 'Alert After'[Alert After] = 40 )",
+   "value": 8.202,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 120 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 120, 'Alert After'[Alert After] = 15 )",
+   "value": 8.291,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 120 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 120, 'Alert After'[Alert After] = 40 )",
+   "value": 8.291,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 135 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 135, 'Alert After'[Alert After] = 15 )",
+   "value": 8.276333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 135 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 135, 'Alert After'[Alert After] = 40 )",
+   "value": 8.276333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 150 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 150, 'Alert After'[Alert After] = 15 )",
+   "value": 7.715333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 150 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 150, 'Alert After'[Alert After] = 40 )",
+   "value": 7.715333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 165 15",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 165, 'Alert After'[Alert After] = 15 )",
+   "value": 7.694,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 165 40",
+   "dax": "CALCULATE ( [Pressure After], Trace[Minute Number] = 165, 'Alert After'[Alert After] = 40 )",
+   "value": 7.694,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 180 15",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 180, 'Alert After'[Alert After] = 15 )",
+   "value": 6.434,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 180 40",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 180, 'Alert After'[Alert After] = 40 )",
+   "value": 6.434,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 195 15",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 195, 'Alert After'[Alert After] = 15 )",
+   "value": 7.407667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 195 40",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 195, 'Alert After'[Alert After] = 40 )",
+   "value": 7.407667,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 210 15",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 210, 'Alert After'[Alert After] = 15 )",
+   "value": 7.256571,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 210 40",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 210, 'Alert After'[Alert After] = 40 )",
+   "value": 7.256571,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 225 15",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 225, 'Alert After'[Alert After] = 15 )",
+   "value": 7.131333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 225 40",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 225, 'Alert After'[Alert After] = 40 )",
+   "value": 7.131333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 240 15",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 240, 'Alert After'[Alert After] = 15 )",
+   "value": 6.607333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 240 40",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 240, 'Alert After'[Alert After] = 40 )",
+   "value": 6.607333,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 255 15",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 255, 'Alert After'[Alert After] = 15 )",
+   "value": 6.301,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 255 40",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 255, 'Alert After'[Alert After] = 40 )",
+   "value": 6.301,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 270 15",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 270, 'Alert After'[Alert After] = 15 )",
+   "value": 9.512857,
+   "tol": 0.002,
+   "source": "count.py"
+  },
+  {
+   "id": "15 July 270 40",
+   "dax": "CALCULATE ( [Pressure Low], Trace[Minute Number] = 270, 'Alert After'[Alert After] = 40 )",
+   "value": 9.512857,
+   "tol": 0.002,
+   "source": "count.py"
+  }
+ ],
+ "outcomes": {}
+}

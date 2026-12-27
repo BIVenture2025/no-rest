@@ -1,0 +1,12 @@
+relationship bf013df5-732b-58a9-a115-b68ab8cbe806
+	fromColumn: Run.Day
+	toColumn: Day.Day
+
+relationship 2dfd28e1-256d-51ec-a64a-925b23816758
+	fromColumn: Run.Kind
+	toColumn: Kind.Kind
+
+relationship 3e703d9e-6a70-510e-812c-fea67ab3e409
+	fromColumn: Day.'Month Number'
+	toColumn: Month.'Month Number'
+

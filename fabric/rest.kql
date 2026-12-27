@@ -1,0 +1,45 @@
+// rest.kql - tables and rules of No Rest. Each block between lines of dashes is one command.
+// A reading arrives about every 10 seconds. The question for each reading: how long has the compressor worked without a rest?
+//----
+.create-merge table compressor_reading (row_no:long, reading_time:datetime, tp2:real, tp3:real, h1:real, dv_pressure:real, reservoirs:real, oil_temperature:real, motor_current:real, comp:real, dv_electric:real, towers:real, mpg:real, lps:real, pressure_switch:real, oil_level:real, caudal_impulses:real)
+//----
+.create-merge table compressor_live (row_no:long, reading_time:datetime, tp2:real, tp3:real, h1:real, dv_pressure:real, reservoirs:real, oil_temperature:real, motor_current:real, comp:real, dv_electric:real, towers:real, mpg:real, lps:real, pressure_switch:real, oil_level:real, caudal_impulses:real, sent_at:datetime, replay_id:string)
+//----
+.alter table compressor_live policy streamingingestion enable
+//----
+.create-or-alter function with (docstring = "Minutes the compressor has worked without a rest, for each reading. Working: air intake open (comp = 0) and motor current above 2 A. A run ends when the compressor rests, when 10 minutes of readings are missing, or when every sensor repeats the same value for 5 minutes (30 readings): then the sensors are frozen and say nothing.", folder = "NoRest") NoRest (T:(reading_time:datetime, tp2:real, tp3:real, h1:real, dv_pressure:real, reservoirs:real, oil_temperature:real, motor_current:real, comp:real, lps:real))
+{
+    T
+    | project reading_time, tp2, tp3, h1, dv_pressure, reservoirs, oil_temperature, motor_current, comp, lps
+    | sort by reading_time asc
+    | extend gap_s = coalesce((reading_time - prev(reading_time)) / 1s, 1e9),
+             same = coalesce(tp2 == prev(tp2) and tp3 == prev(tp3) and h1 == prev(h1) and dv_pressure == prev(dv_pressure) and reservoirs == prev(reservoirs) and oil_temperature == prev(oil_temperature) and motor_current == prev(motor_current), false)
+    | extend still = row_cumsum(toint(same), not(same))
+    | extend working = comp < 0.5 and motor_current > 2.0 and still < 30
+    | extend starts = working and (not(coalesce(prev(working), false)) or gap_s > 600)
+    | extend minutes = iff(working, row_cumsum(iff(starts or not(working), 0.0, gap_s), starts or not(working)) / 60.0, 0.0)
+    | extend run_no = row_cumsum(toint(starts))
+    | project reading_time, tp3, motor_current, lps, working, starts, minutes, run_no, frozen = still >= 30
+}
+//----
+.create-or-alter function with (docstring = "One row for each run without a rest.", folder = "NoRest") RestRuns ()
+{
+    NoRest(compressor_reading)
+    | where working
+    | summarize started = min(reading_time), ended = max(reading_time), minutes = max(minutes), start_pressure = take_anyif(tp3, starts), lowest_pressure = min(tp3) by run_no
+}
+//----
+.create-or-alter function with (docstring = "The reading at which the live compressor passes the limit, once per run. Read by the alert every minute: each full minute is read once.", folder = "NoRest") RestAlert (limit_minutes:real = 15.0)
+{
+    let to_time = bin(now() - 10s, 1m);
+    let newest = toscalar(compressor_live | summarize arg_max(sent_at, replay_id) | project replay_id);
+    let live = compressor_live | where replay_id == newest | extend arrived = ingestion_time();
+    let crossed = NoRest(live)
+        | where minutes >= limit_minutes
+        | summarize arg_min(reading_time, minutes, tp3) by run_no;
+    crossed
+    | join kind=inner (live | project reading_time, arrived, sent_at) on reading_time
+    | where arrived >= to_time - 1m and arrived < to_time
+    | project machine = "Compressor", reading_time, minutes = round(minutes, 1), pressure_bar = round(tp3, 2), sent_at, arrived
+}
+//----

@@ -1,0 +1,371 @@
+/// All measures, in folders.
+table _Measures
+	lineageTag: e21f3e2a-7eba-5286-9332-e019686ded1d
+
+	/// Minutes without a rest before the alert, set by the slider.
+	measure 'Limit Chosen' = SELECTEDVALUE ( 'Alert After'[Alert After], Local.Setting ( "Alert after, minutes" ) )
+		formatString: 0" min"
+		displayFolder: Inputs
+		lineageTag: 0fcb9011-b8cd-56ec-ad0a-9cb7e0466154
+
+	/// Letter of the leak that is picked; 5 June when none is.
+	measure 'Leak Chosen' = SELECTEDVALUE ( Leak[Leak], "C" ) // dax-ok: STATIC_TEXT the leak shown first
+		displayFolder: Inputs
+		lineageTag: 7e2f2d6b-1745-5bd7-8883-28b3f32980b8
+
+	/// Middle length of a run in the healthy month.
+	measure 'Usual Run' = CALCULATE ( MEDIAN ( Run[Minutes] ), Month[Healthy] = 1 )
+		formatString: 0.0" min"
+		displayFolder: Rest
+		lineageTag: b94de004-7686-532c-b914-5b1acecdac1e
+
+	/// Longest run in the healthy month.
+	measure 'Longest Healthy Run' = CALCULATE ( MAX ( Run[Minutes] ), Month[Healthy] = 1 )
+		formatString: 0.0" min"
+		displayFolder: Rest
+		lineageTag: a72e0fd1-762d-54e0-b759-0083de301cff
+
+	/// Longest run in a reported leak, hours.
+	measure 'Longest Leak Run' = DIVIDE ( CALCULATE ( MAX ( Run[Minutes] ), Kind[In Report] = 1 ), Local.Setting ( "Minutes in an hour" ) )
+		formatString: #,0.0" h"
+		displayFolder: Rest
+		lineageTag: 5433c512-96a5-5146-b0e5-31868d277670
+
+	/// Readings in the filter.
+	measure Readings = SUM ( Day[Readings] )
+		formatString: #,0
+		displayFolder: Rest
+		lineageTag: a503ce24-f63f-54dd-af68-1dc5cbddc899
+
+	/// Pressure on the healthy day, bar.
+	measure 'Healthy Pressure' = CALCULATE ( AVERAGE ( Trace[Pressure] ), Trace[Case] = "H" )
+		formatString: 0.0
+		displayFolder: Rest
+		lineageTag: 11c63b3e-1dcc-5967-9c01-a6a9734b1689
+
+	/// Pressure around the leak that is picked, bar.
+	measure 'Leak Pressure' =
+			VAR LeakPicked = [Leak Chosen]
+			RETURN
+				CALCULATE ( AVERAGE ( Trace[Pressure] ), Trace[Case] = LeakPicked )
+		formatString: 0.0
+		displayFolder: Rest
+		lineageTag: 688e92f0-efee-5b92-81fe-5650278e56cc
+
+	/// Length of the first long run of the leak that is picked, minutes.
+	measure 'Leak Run Minutes' =
+			VAR RunStart = Local.LeakRun ( [Leak Chosen], [Limit Chosen] )
+			RETURN
+				CALCULATE ( MAX ( Run[Minutes] ), Run[Started] = RunStart )
+		formatString: #,0
+		displayFolder: Rest
+		lineageTag: 9bd93f80-2ba2-5c70-a721-e084bdf96597
+
+	/// Longest run of the day in hours, when it belongs to a reported leak.
+	measure 'Day In Report' =
+			VAR LongestReported = CALCULATE ( MAX ( Run[Minutes] ), Kind[In Report] = 1 )
+			VAR LongestOther = CALCULATE ( MAX ( Run[Minutes] ), Kind[In Report] = 0 )
+			RETURN
+				IF ( LongestReported > LongestOther, DIVIDE ( LongestReported, Local.Setting ( "Minutes in an hour" ) ) )
+		formatString: #,0.0
+		displayFolder: Rest
+		lineageTag: 2b18e646-147b-5d6c-ad20-d47b2c8f5e41
+
+	/// Longest run of the day in hours, when it does not belong to a reported leak.
+	measure 'Day Not In Report' =
+			VAR LongestReported = CALCULATE ( MAX ( Run[Minutes] ), Kind[In Report] = 1 )
+			VAR LongestOther = CALCULATE ( MAX ( Run[Minutes] ), Kind[In Report] = 0 )
+			RETURN
+				IF ( LongestReported <= LongestOther, DIVIDE ( LongestOther, Local.Setting ( "Minutes in an hour" ) ) )
+		formatString: #,0.0
+		displayFolder: Rest
+		lineageTag: 390a560a-3f66-5142-93c7-47bb200aba23
+
+	/// Alerts in the filter.
+	measure Alerts = Local.Alerts ( [Limit Chosen] )
+		formatString: #,0
+		displayFolder: Alert
+		lineageTag: 4d79771c-a1c9-5166-a5aa-d781181f14e2
+
+	/// Reported leaks with at least one alert.
+	measure 'Leaks Caught' =
+			VAR LowestMinutes = [Limit Chosen]
+			RETURN
+				CALCULATE ( DISTINCTCOUNT ( Run[Leak] ), Kind[In Report] = 1, Run[Minutes] >= LowestMinutes ) + 0
+		formatString: 0
+		displayFolder: Alert
+		lineageTag: eab920e1-fe6b-5411-894d-4b64b781b16c
+
+	/// Reported leaks.
+	measure Leaks = CALCULATE ( COUNTROWS ( Leak ), REMOVEFILTERS ( Leak ) )
+		formatString: 0
+		displayFolder: Alert
+		lineageTag: 60065340-34fb-5198-9d29-e7868a6864e4
+
+	/// Alerts outside the reported leaks.
+	measure 'Other Alerts' = CALCULATE ( [Alerts], Kind[In Report] = 0 )
+		formatString: #,0
+		displayFolder: Alert
+		lineageTag: f2098143-087a-5a32-a56c-5f5977d7c8b6
+
+	/// Alerts outside the reported leaks, per week.
+	measure 'Others a Week' = DIVIDE ( [Other Alerts], Local.Setting ( "Weeks tested" ) )
+		formatString: 0.0
+		displayFolder: Alert
+		lineageTag: 4484655e-7989-5c5f-b708-2cbdff18a933
+
+	/// When the first alert of the leak goes off.
+	measure 'Alert Time' =
+			VAR LowestMinutes = [Limit Chosen]
+			RETURN
+				Local.LeakRun ( [Leak Chosen], LowestMinutes ) + DIVIDE ( LowestMinutes, Local.Setting ( "Minutes in a day" ) )
+		formatString: d mmm yyyy hh:nn
+		displayFolder: Alert
+		lineageTag: f4f726dc-5ddd-59b9-9724-caa3e4c19ca3
+
+	/// When the train's own low-pressure signal came on during the run.
+	measure 'Low Time' = Local.LowTime ( [Leak Chosen], [Limit Chosen] )
+		formatString: d mmm yyyy hh:nn
+		displayFolder: Alert
+		lineageTag: 7cfae5b4-c1be-505b-96c6-0a6fe5c49b26
+
+	/// Minutes between the alert and the low-pressure signal.
+	measure Warning =
+			VAR SignalTime = [Low Time]
+			RETURN
+				IF ( NOT ISBLANK ( SignalTime ), ( SignalTime - [Alert Time] ) * Local.Setting ( "Minutes in a day" ) )
+		formatString: 0
+		displayFolder: Alert
+		lineageTag: ec6512b0-377f-5f43-a85d-8f8baf373158
+
+	/// Warning time of the one leak in which the low-pressure signal came on.
+	measure 'Warning 15 July' = CALCULATE ( [Warning], Leak[Leak] = "D" )
+		formatString: 0" min"
+		displayFolder: Alert
+		lineageTag: 51e40df8-8642-5160-8f99-e23b1d0f3506
+
+	/// Warning time in words.
+	measure 'Warning Text' = Local.HoursText ( [Warning 15 July] )
+		displayFolder: Alert
+		lineageTag: 5480d8c9-5851-58d4-8588-2b02c6fe01af
+
+	/// When the alert goes off, as text.
+	measure 'Alert At' = FORMAT ( [Alert Time], "d mmm, hh:nn" )
+		displayFolder: Alert
+		lineageTag: 5550abf1-0b27-59e4-9cf6-a2a853ee0686
+
+	/// When the low-pressure signal came on, as text.
+	measure 'Low At' = IF ( ISBLANK ( [Low Time] ), "Not while it ran", FORMAT ( [Low Time], "d mmm, hh:nn" ) )
+		displayFolder: Alert
+		lineageTag: a9cf29fb-6c91-57b0-b624-b90d435daf95
+
+	/// Length of the first long run, as text.
+	measure 'Run Length' = Local.HoursText ( [Leak Run Minutes] )
+		displayFolder: Alert
+		lineageTag: 784371b8-d556-583b-9d35-d8443b83b6e0
+
+	/// Pressure on 15 July until the alert, bar.
+	measure 'Pressure Before' =
+			VAR AlertMinute = [Limit Chosen]
+			VAR LastMinute = Local.Setting ( "Chart end, minutes" )
+			RETURN
+				CALCULATE ( AVERAGE ( Trace[Pressure] ), Trace[Case] = "D", KEEPFILTERS ( Trace[Minute Number] <= LastMinute ), KEEPFILTERS ( Trace[Minute Number] < AlertMinute ) )
+		formatString: 0.0
+		displayFolder: Alert
+		lineageTag: 4afa9736-a00e-516c-af37-6c8f2503e369
+
+	/// Pressure on 15 July from the alert until the low-pressure signal, bar.
+	measure 'Pressure After' =
+			VAR AlertMinute = [Limit Chosen]
+			VAR SignalTime = Local.LowTime ( "D", AlertMinute )
+			VAR LastMinute = Local.Setting ( "Chart end, minutes" )
+			RETURN
+				CALCULATE ( AVERAGE ( Trace[Pressure] ), Trace[Case] = "D", KEEPFILTERS ( Trace[Minute Number] <= LastMinute ), KEEPFILTERS ( Trace[Minute Number] >= AlertMinute ), KEEPFILTERS ( Trace[Clock] < SignalTime ) )
+		formatString: 0.0
+		displayFolder: Alert
+		lineageTag: 9dcef6cf-8d65-518c-b217-750fa321af9b
+
+	/// Pressure on 15 July after the low-pressure signal, bar.
+	measure 'Pressure Low' =
+			VAR AlertMinute = [Limit Chosen]
+			VAR SignalTime = Local.LowTime ( "D", AlertMinute )
+			VAR LastMinute = Local.Setting ( "Chart end, minutes" )
+			RETURN
+				CALCULATE ( AVERAGE ( Trace[Pressure] ), Trace[Case] = "D", KEEPFILTERS ( Trace[Minute Number] <= LastMinute ), KEEPFILTERS ( Trace[Clock] >= SignalTime ) )
+		formatString: 0.0
+		displayFolder: Alert
+		lineageTag: 23d08958-14a8-5e61-81c9-46e5d3e0aed3
+
+	/// Alerts in the reported leaks, for the limit on the axis.
+	measure 'In Reports At Limit' =
+			VAR LowestMinutes = MAX ( 'Limit Step'[Minutes] )
+			RETURN
+				CALCULATE ( Local.Alerts ( LowestMinutes ), Kind[In Report] = 1 )
+		formatString: #,0
+		displayFolder: Alert
+		lineageTag: 496178b3-b4cc-5697-8bc2-2e31c1fa902c
+
+	/// Alerts outside the reported leaks, for the limit on the axis.
+	measure 'Others At Limit' =
+			VAR LowestMinutes = MAX ( 'Limit Step'[Minutes] )
+			RETURN
+				CALCULATE ( Local.Alerts ( LowestMinutes ), Kind[In Report] = 0 )
+		formatString: #,0
+		displayFolder: Alert
+		lineageTag: eabcc6f8-67ac-5398-8281-f909c71ac7eb
+
+	/// Alerts outside the reported leaks that lasted long.
+	measure 'Long Others' = CALCULATE ( Local.Alerts ( Local.Setting ( "Long alert, hours" ) * Local.Setting ( "Minutes in an hour" ) ), Kind[In Report] = 0 )
+		formatString: #,0
+		displayFolder: Others
+		lineageTag: c2ee56b0-9fad-5db2-a58d-075899b73331
+
+	/// Alerts while the tank fills again from low pressure.
+	measure 'Refill Alerts' = CALCULATE ( [Alerts], Kind[Kind] = "Refill from low pressure" )
+		formatString: #,0
+		displayFolder: Others
+		lineageTag: bd899c59-07f2-5d03-ab3a-58257ab0c12d
+
+	/// Times the train's own low-pressure signal came on.
+	measure 'Signal Times' = COUNTROWS ( 'Low Pressure' )
+		formatString: #,0
+		displayFolder: Others
+		lineageTag: 6ea2f9b4-cc8f-57ca-b034-8d809e299ba3
+
+	/// Times the signal came on right after a gap in the readings.
+	measure 'Signal After Gap' = CALCULATE ( [Signal Times], 'Low Pressure'[After Gap] = 1 )
+		formatString: #,0
+		displayFolder: Others
+		lineageTag: 9c8547c3-4447-53de-bc1e-e7409297eb95
+
+	/// Alerts outside the reported leaks, by how long they lasted.
+	measure 'Band Alerts' =
+			VAR LowMinutes = MAX ( SELECTEDVALUE ( 'Length Band'[From Minutes] ), [Limit Chosen] )
+			VAR HighMinutes = SELECTEDVALUE ( 'Length Band'[To Minutes] )
+			RETURN
+				CALCULATE ( COUNTROWS ( FILTER ( Run, Run[Minutes] >= LowMinutes && Run[Minutes] < HighMinutes ) ), Kind[In Report] = 0 ) + 0
+		formatString: #,0
+		displayFolder: Others
+		lineageTag: dbde5989-5f19-5415-aa2b-12145cb347cb
+
+	/// Length of an alert outside the reported leaks, hours.
+	measure 'Other Hours' =
+			VAR LongestMinutes = CALCULATE ( MAX ( Run[Minutes] ), Kind[In Report] = 0 )
+			RETURN
+				IF ( LongestMinutes >= [Limit Chosen], DIVIDE ( LongestMinutes, Local.Setting ( "Minutes in an hour" ) ) )
+		formatString: #,0.0
+		displayFolder: Others
+		lineageTag: 13b3f8a6-1ac4-5df3-9ee1-c6ce82321ebd
+
+	/// Headline of the Rest page.
+	measure 'Headline Rest' = "A healthy compressor rests after about " & FORMAT ( [Usual Run], "0" ) & " minutes. With an air leak it worked up to " & FORMAT ( [Longest Leak Run], "0" ) & " hours without a rest"
+		displayFolder: Headlines
+		lineageTag: 26ac7e74-43c1-5760-aab5-806988de9ab0
+
+	/// What the usual run means.
+	measure 'Ref Usual' = "Half of the runs in February are shorter" // dax-ok: STATIC_TEXT a card note must be a measure
+		displayFolder: Card notes
+		lineageTag: f4934ff1-1435-5321-8ea8-dded4bd2e938
+
+	/// Runs in the healthy month.
+	measure 'Ref Healthy' = "In February 2020, " & FORMAT ( CALCULATE ( COUNTROWS ( Run ), Month[Healthy] = 1 ), "#,0" ) & " runs"
+		displayFolder: Card notes
+		lineageTag: 23a9e6cf-aeed-55fb-af3a-cdc0c98a6cd5
+
+	/// Where the longest run belongs.
+	measure 'Ref Leak Run' = "From 5 June 2020, one of " & [Leaks] & " reported leaks"
+		displayFolder: Card notes
+		lineageTag: 1d847c36-9f1c-5487-bcae-c7e1fdc30ba1
+
+	/// Period of the readings.
+	measure 'Ref Readings' = "February to August 2020, " & FORMAT ( COUNTROWS ( Day ), "0" ) & " days"
+		displayFolder: Card notes
+		lineageTag: dd529810-abc0-5fa4-b89e-8d7ffcc7a458
+
+	/// The leak on the chart.
+	measure 'Sub Pressure' = "Pressure in bar, by hour. At hour 0 the long run of " & LOOKUPVALUE ( Leak[Leak Day], Leak[Leak], [Leak Chosen] ) & " begins"
+		displayFolder: Titles
+		lineageTag: e0a83656-2bbf-54b5-b9e4-6939e2fd30e0
+
+	/// Headline of the Alert page; follows the slider.
+	measure 'Headline Alert' = "An alert after " & [Limit Chosen] & " minutes without a rest finds " & [Leaks Caught] & " of " & [Leaks] & " reported leaks. It also goes off " & Local.Times ( [Other Alerts] )
+		displayFolder: Headlines
+		lineageTag: 70d9748c-d29b-5b6f-9e97-57ffc2372c9d
+
+	/// Number of reported leaks.
+	measure 'Ref Caught' = "Of " & [Leaks] & " air leaks in the reports"
+		displayFolder: Card notes
+		lineageTag: fb21ee7b-7283-5d83-91cf-28f6f0e93fd4
+
+	/// Other alerts per week.
+	measure 'Ref Others' = "About " & FORMAT ( [Others a Week], "0.0" ) & " a week, March to August"
+		displayFolder: Card notes
+		lineageTag: d0412932-eb67-572f-880e-f9510326310f
+
+	/// Warning time against what the operator needs.
+	measure 'Ref Warning' = IF ( ROUND ( [Warning 15 July], 0 ) >= Local.Setting ( "Warning needed, hours" ) * Local.Setting ( "Minutes in an hour" ), "Enough: ", "Too short: " ) & "the operator needs " & Local.Setting ( "Warning needed, hours" ) & " hours"
+		displayFolder: Card notes
+		lineageTag: 6cbbe602-3a2b-5bb0-952d-cca1e2447fee
+
+	/// The limit against the healthy month.
+	measure 'Ref Limit' = "The longest run in February: " & FORMAT ( [Longest Healthy Run], "0.0" ) & " minutes"
+		displayFolder: Card notes
+		lineageTag: 7e7bb7d3-f5de-56bb-91c4-def0be29ffce
+
+	/// Headline of the Others page; follows the slider.
+	measure 'Headline Others' = FORMAT ( [Other Alerts], "#,0" ) & " other alerts in six months. " & [Long Others] & " lasted over " & Local.Setting ( "Long alert, hours" ) & " hours, as long as the reported leaks, and no report mentions them"
+		displayFolder: Headlines
+		lineageTag: 3ba6afa1-f299-5823-8037-02c140328493
+
+	/// What counts as long.
+	measure 'Ref Long' = "Over " & Local.Setting ( "Long alert, hours" ) & " hours without a rest"
+		displayFolder: Card notes
+		lineageTag: a51f30a1-7dbe-54c2-bc9a-e193a104ad12
+
+	/// What counts as a refill.
+	measure 'Ref Refill' = "They start below " & Local.Setting ( "Refill below, bar" ) & " bar"
+		displayFolder: Card notes
+		lineageTag: 6a393757-0b4c-5ada-a188-242288ef1a4f
+
+	/// The signal mostly comes on when the train starts.
+	measure 'Ref Signal' = FORMAT ( [Signal After Gap], "0" ) & " of them right after a gap in the readings"
+		displayFolder: Card notes
+		lineageTag: 5e257aa2-c33a-52f6-9e7b-64a641e47f26
+
+	/// From the design system: ink.
+	measure 'Colour Quiet' = "#1E1F22" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: af2ad67a-b815-5039-8e3b-6222ddf50429
+
+	/// From the design system: ink_2.
+	measure 'Colour Muted' = "#51555C" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: 5a416547-e703-524f-8d35-a6f291854b60
+
+	/// From the design system: anchor.
+	measure 'Colour Accent' = "#2F6DA8" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: da160e36-0fc0-5bcb-a5d2-14ba8a49c83f
+
+	column Blank
+		dataType: string
+		isHidden
+		lineageTag: 69d7068a-9a30-5601-bf7a-a75bf2d040b7
+		summarizeBy: none
+		sourceColumn: Blank
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Result = #table(type table [Blank = text], {})
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

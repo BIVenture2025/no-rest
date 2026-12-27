@@ -1,0 +1,4 @@
+__pycache__/
+fabric/ids.json
+checks/facts_result.json
+.pbi/

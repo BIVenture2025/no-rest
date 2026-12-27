@@ -1,0 +1,43 @@
+/// Terms used in the report.
+table Word
+	lineageTag: 6b4a2a99-7f04-5802-8527-997ac2a5d4be
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 15056206-1783-5ba8-96c8-b3394f41f344
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Term
+		dataType: string
+		lineageTag: 72216e40-20cf-584b-bbfe-16065ee4d5fb
+		summarizeBy: none
+		sourceColumn: Term
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Meaning
+		dataType: string
+		lineageTag: 753f70a3-f303-5474-b028-1cb2dec09e9c
+		summarizeBy: none
+		sourceColumn: Meaning
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Word = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Compressor","The machine that makes compressed air. Here: on a metro train"},{2,"Run","The time it works without a rest. It rests when the tank is full"},{3,"Air leak","Air escapes, so the tank never gets full and the compressor cannot rest"},{4,"bar","Unit of pressure. The usual range here is 8 to 10 bar"},{5,"Refill","A run that starts below 7 bar, often after the train was switched off"}},
+				    Result = #table(type table [Order = Int64.Type, Term = text, Meaning = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

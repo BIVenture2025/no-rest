@@ -1,0 +1,33 @@
+/// Default choices the report reads. Written from the settings file.
+table Setting
+	lineageTag: df866398-22ba-5a97-919c-35d09eee1e69
+
+	column Setting
+		isKey
+		dataType: string
+		lineageTag: 8543ffb2-5b31-5493-9870-a0071a35d1d8
+		summarizeBy: none
+		sourceColumn: Setting
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		formatString: 0.00
+		lineageTag: 75f4b626-7acb-5a88-bb1e-7a7a12cb4d87
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Setting = m
+		mode: import
+		source =
+				let
+				    Rows = {{"Alert after, minutes",15},{"Long alert, hours",4},{"Refill below, bar",7},{"Warning needed, hours",2},{"Weeks tested",26.31},{"Chart end, minutes",275},{"Minutes in an hour",60},{"Minutes in a day",1440}},
+				    Result = #table(type table [Setting = text, Value = number], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

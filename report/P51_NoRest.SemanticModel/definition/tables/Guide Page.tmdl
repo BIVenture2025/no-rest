@@ -1,0 +1,51 @@
+/// What each page answers.
+table 'Guide Page'
+	lineageTag: 42b568c6-eede-58a8-b54d-623e37f683e1
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dc544b12-0b1f-5988-8fd1-a7cbebaf6b2b
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Page
+		dataType: string
+		lineageTag: 623790e0-c87f-596b-b65f-30816697e93e
+		summarizeBy: none
+		sourceColumn: Page
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Question
+		dataType: string
+		lineageTag: a7eafea9-bad8-5b8e-9a37-a35467b63fbb
+		summarizeBy: none
+		sourceColumn: Question
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'How to use it'
+		dataType: string
+		lineageTag: b25af43a-1267-5471-be65-7298376bb1e4
+		summarizeBy: none
+		sourceColumn: How to use it
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Guide Page' = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Rest","What changes when the compressor has an air leak?","Pick one of the four reported leaks."},{2,"Alert","What would an alert have found, and how early?","Move the slider to change when the alert goes off."},{3,"Others","What about the alerts that no report explains?","The slider works here too. The list shows the longest first."}},
+				    Result = #table(type table [Order = Int64.Type, Page = text, Question = text, #"How to use it" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

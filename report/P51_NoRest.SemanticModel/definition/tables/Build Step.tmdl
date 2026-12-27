@@ -1,0 +1,51 @@
+/// How the figures were made in Microsoft Fabric.
+table 'Build Step'
+	lineageTag: c6db91f5-239c-5a14-8b89-9b1881a71450
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c95f780b-bdd2-5c2c-a18c-292178a77214
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Part
+		dataType: string
+		lineageTag: afda315a-ee18-50c9-bd42-b598d37708b0
+		summarizeBy: none
+		sourceColumn: Part
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'What it does'
+		dataType: string
+		lineageTag: a28cb912-41a6-566b-9a37-6a334ff3c483
+		summarizeBy: none
+		sourceColumn: What it does
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Why it is there'
+		dataType: string
+		lineageTag: 3677f752-143a-5b42-9c94-5e578fc409ae
+		summarizeBy: none
+		sourceColumn: Why it is there
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Build Step' = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Eventstream","Takes the readings one by one, as a machine would send them","One door for live data. Nothing to refresh"},{2,"Eventhouse","Keeps 1,516,948 readings. One rule counts the minutes without a rest","Made for readings in order of time. The rule runs over all of them in seconds"},{3,"Activator","Asks the rule every minute and sends an email","In the test the email came 72 seconds after the reading"},{4,"Lakehouse","Keeps the raw file and the results","The same place as in episode 3"},{5,"This report","Reads a copy of the results","The public link does not depend on Fabric"}},
+				    Result = #table(type table [Order = Int64.Type, Part = text, #"What it does" = text, #"Why it is there" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

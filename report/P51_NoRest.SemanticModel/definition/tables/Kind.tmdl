@@ -1,0 +1,45 @@
+/// What a run belongs to.
+table Kind
+	lineageTag: a12d82d9-5b55-554d-948a-fab81196e47f
+
+	column Kind
+		isKey
+		dataType: string
+		lineageTag: 7f45c6bc-cbcf-5c27-9c8b-36fb3713ec34
+		summarizeBy: none
+		sourceColumn: Kind
+		sortByColumn: 'Kind Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kind Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7d4a4393-99aa-53a9-b153-9a2f23136926
+		summarizeBy: none
+		sourceColumn: Kind Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'In Report'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e8881db2-9dc8-5bc7-b3a0-74762597a18b
+		summarizeBy: none
+		sourceColumn: In Report
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Kind = m
+		mode: import
+		source =
+				let
+				    Rows = {{"In a reported leak",1,1},{"Refill from low pressure",2,0},{"Not in any report",3,0}},
+				    Result = #table(type table [Kind = text, #"Kind Order" = Int64.Type, #"In Report" = Int64.Type], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,45 @@
+/// Months with readings.
+table Month
+	lineageTag: c8f91536-9842-587d-a14d-19b2281213b7
+
+	column 'Month Number'
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7349eb83-3ffd-5357-a424-b8c6c4adc95a
+		summarizeBy: none
+		sourceColumn: Month Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: 45c3c98d-950c-551d-8bdb-c39c5cc09707
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Healthy
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ea1f61ff-9fcd-595f-8911-e0a63cb5a184
+		summarizeBy: none
+		sourceColumn: Healthy
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Month = m
+		mode: import
+		source =
+				let
+				    Rows = {{2,"Feb",1},{3,"Mar",0},{4,"Apr",0},{5,"May",0},{6,"Jun",0},{7,"Jul",0},{8,"Aug",0},{9,"Sep",0}},
+				    Result = #table(type table [#"Month Number" = Int64.Type, Month = text, Healthy = Int64.Type], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

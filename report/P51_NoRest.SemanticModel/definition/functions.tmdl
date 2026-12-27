@@ -1,0 +1,43 @@
+/// One value from the settings table. @param settingName the name as stored.
+function 'Local.Setting' =
+		( settingName : STRING ) =>
+			LOOKUPVALUE ( Setting[Value], Setting[Setting], settingName )
+	lineageTag: 83bb57f7-e748-5437-879c-73fef7aa439d
+
+/// Runs that last at least this long, for the runs in the filter. Each one gives one alert. @param lowestMinutes minutes without a rest before the alert.
+function 'Local.Alerts' =
+		( lowestMinutes : DOUBLE ) =>
+			COUNTROWS ( FILTER ( Run, Run[Minutes] >= lowestMinutes ) ) + 0
+	lineageTag: 72f639c0-a497-50f5-a30c-d379a2e03ad0
+
+/// Start of the first run in a reported leak that gives an alert. @param leakCode the letter of the leak. @param lowestMinutes minutes without a rest before the alert.
+function 'Local.LeakRun' =
+		( leakCode : STRING, lowestMinutes : DOUBLE ) =>
+			CALCULATE ( MIN ( Run[Started] ), Run[Leak] = leakCode, Run[Minutes] >= lowestMinutes )
+	lineageTag: dd8c75e1-c68f-5dc1-8273-09f897df89b4
+
+/// When the train's own low-pressure signal came on during that run; blank when it did not. @param leakCode the letter of the leak. @param lowestMinutes minutes without a rest before the alert.
+function 'Local.LowTime' =
+		( leakCode : STRING, lowestMinutes : DOUBLE ) =>
+			VAR RunStart = Local.LeakRun ( leakCode, lowestMinutes )
+			VAR RunEnd = CALCULATE ( MAX ( Run[Ended] ), Run[Started] = RunStart )
+			RETURN
+				CALCULATE ( MIN ( 'Low Pressure'[Started] ), 'Low Pressure'[After Gap] = 0, 'Low Pressure'[Started] >= RunStart, 'Low Pressure'[Started] <= RunEnd )
+	lineageTag: 3813fe6b-e726-5b5e-aa69-467350226f26
+
+/// A duration in words. @param durationMinutes the duration in minutes.
+function 'Local.HoursText' =
+		( durationMinutes : DOUBLE ) =>
+			VAR WholeMinutes = ROUND ( durationMinutes, 0 )
+			VAR HourPart = INT ( DIVIDE ( WholeMinutes, Local.Setting ( "Minutes in an hour" ) ) )
+			VAR MinutePart = WholeMinutes - HourPart * Local.Setting ( "Minutes in an hour" )
+			RETURN
+				IF ( HourPart > 0, HourPart & " h ", "" ) & MinutePart & " min"
+	lineageTag: 8e63a1ec-75e4-514c-bb10-f67c83371782
+
+/// A count with the right word. @param howMany the count.
+function 'Local.Times' =
+		( howMany : INT64 ) =>
+			FORMAT ( howMany, "#,0" ) & IF ( howMany = 1, " other time", " other times" )
+	lineageTag: 5bd24521-a6e5-507b-b9e1-b040edbcfd69
+
